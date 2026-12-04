@@ -1,6 +1,11 @@
 ```
 some of the stuff I do (2026):
 
+- AI:
+	- I have built a local harness that enables the provisioning and management of agents on VPS: https://fern91.com/bonsai/
+	- I am proficient in Claude/Cursor/Gemini/ChatGPT and understand LLM rules and skills, context windows and harnesses.
+	- I have also constructed some small LLM's using python, with AI assistance.
+
 - Golang:
 	- Decoupled design [interfaces / objects / factories]
 	- Building generic solutions that are extremely fast & efficient
@@ -10,9 +15,10 @@ some of the stuff I do (2026):
 - Git:
 	- Github actions
 
-- Terraform:
-	- Creating module patterns for simplicity
+- Devops:
+	- Creating terraform module patterns for simplicity
 	- Creating cloud infrastructure
+	- Automating the deployment and management of 1 or many services and products
 
 - AWS SDK:
 	- Lambda [functions]
