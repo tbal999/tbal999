@@ -1,5 +1,5 @@
 ```
-some of the stuff I do (2026):
+for my more serious work go here: https://fern91.com/git/
 
 - AI:
 	- I have built a local harness that enables the provisioning and management of agents on VPS: https://fern91.com/bonsai/
