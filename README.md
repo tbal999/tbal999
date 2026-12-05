@@ -2,7 +2,7 @@
 for my more serious personal work go here: https://fern91.com/git/
 
 - AI:
-	- I have built a local harness that enables the provisioning and management of agents on VPS: https://fern91.com/bonsai/
+	- I have built a LLM harness that enables the provisioning and management of agents on VPS: https://fern91.com/bonsai/
 	- I am proficient in Claude/Cursor/Gemini/ChatGPT and understand LLM rules and skills, context windows and harnesses.
 	- I have also constructed some small LLM's using python, with AI assistance.
 
